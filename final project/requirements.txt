@@ -1,53 +1,20 @@
+# Coursemate AI — app dependencies
+
+# UI
+streamlit
+
+# Environment variables
+python-dotenv
+
+# LangChain
 langchain
 langchain-core
 langchain-community
+langchain-text-splitters
+langchain-google-genai
 
-# LLM Providers
-
-langchain-openai
-langchain-mistralai
-openai
-mistralai
-
-# Vector Database
-
+# Vector store
 chromadb
 
-# Embedding Models
-
-sentence-transformers
-
-# Document Loaders dependencies
-
+# PDF loading
 pypdf
-unstructured
-beautifulsoup4
-lxml
-arxiv<4
-
-# Text Processing
-
-tiktoken
-
-# Environment Variables
-
-python-dotenv
-
-# Data Handling
-
-pandas
-numpy
-
-# API / App Layer (optional but common in RAG apps)
-
-fastapi
-uvicorn
-
-# UI (optional)
-
-streamlit
-
-# Utilities
-
-tqdm
-requests
