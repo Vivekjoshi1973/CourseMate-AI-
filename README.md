@@ -1,6 +1,10 @@
 # Coursemate AI
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://coursemate-ai-app.streamlit.app/)
+
 A RAG-powered document chat app. Upload a PDF, TXT or MD file and ask questions about it — answers come back with page-numbered sources.
+
+**Live app: [coursemate-ai-app.streamlit.app](https://coursemate-ai-app.streamlit.app/)**
 
 Built with **Streamlit**, **LangChain**, **Google Gemini** and **ChromaDB**.
 
@@ -41,6 +45,8 @@ Answer ◀── Gemini 2.5 Flash ◀── Prompt + History ◀── Similarit
 ```
 
 ## Setup
+
+Prefer not to run locally? Skip to step 3 — the app is already live at **[coursemate-ai-app.streamlit.app](https://coursemate-ai-app.streamlit.app/)**.
 
 **1. Install dependencies**
 
