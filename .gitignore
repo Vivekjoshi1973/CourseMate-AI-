@@ -1,3 +1,13 @@
 .env
 __pycache__/
 rag/
+
+# generated vector stores
+chroma_db/
+chroma-db/
+
+# editor
+.vscode/
+
+# streamlit
+.streamlit/secrets.toml
