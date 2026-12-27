@@ -23,7 +23,7 @@ splitter=RecursiveCharacterTextSplitter(
 chunks=splitter.split_documents(docs);
 template=ChatPromptTemplate.from_messages(
     [("system","you are a AI that summarizes the text"),
-     ("human","{data}")] # human is sending text to system
+     ("human","{data}")] # human is sending text to system to summarize the text 
 )
 
 model = ChatGoogleGenerativeAI(
@@ -37,3 +37,9 @@ prompt = template.format_messages(data=docs[0].page_content) # fetching pagecont
 result = model.invoke(prompt)
 
 print(result.content)
+
+# if rate limiting exceeded shows then we need to implement chunking first then store it in vector db then give it to the llm 
+# every model has a different context window 
+
+# we cant make database here because we have to run this file again and again and database will be created again and again 
+# so create a new file and make db there 

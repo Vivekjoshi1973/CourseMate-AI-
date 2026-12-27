@@ -23,6 +23,7 @@ pypdf
 unstructured
 beautifulsoup4
 lxml
+arxiv<4
 
 # Text Processing
 
